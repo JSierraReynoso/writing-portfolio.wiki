@@ -1,3 +1,5 @@
+![](https://github.com/JSierraReynoso/writing-portfolio/blob/main/ACOSO%20(2).jpg)
+
 # Heading 1
 
 Here is my text
