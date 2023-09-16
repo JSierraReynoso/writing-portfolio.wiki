@@ -23,3 +23,10 @@ Here is my text
 Welcome to the writing-portfolio wiki!
 
 [jordan.stanchev@jpdocu.com](mailto:sierrareynosojorge@gmail.com) 
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=g10qKRsi28U"> 
+		<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
