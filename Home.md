@@ -1,8 +1,7 @@
-![](https://github.com/JSierraReynoso/writing-portfolio/blob/main/ACOSO%20(2).jpg)
-
 # Heading 1
 
 Here is my text
+
 
 | col1 | col2| col3 | 
 --- | --- | --- 
@@ -15,6 +14,8 @@ Here is my text
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ## Heading 2
+
+<img src="https://github.com/JSierraReynoso/writing-portfolio/blob/main/ACOSO%20(2).jpg" width="500">
 
 ### Heading 3
 
