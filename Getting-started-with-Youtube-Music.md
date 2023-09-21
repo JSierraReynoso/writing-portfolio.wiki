@@ -48,3 +48,6 @@ _In this section provide the steps that the users need to follow to achieve the 
 _In this section provide information on the expected result, once the user performs the steps of the task._
 ### Example
 _In this section example on performing the steps to achieve the expected result._
+
+
+https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/topic_templates_syntax_markdown.txt
