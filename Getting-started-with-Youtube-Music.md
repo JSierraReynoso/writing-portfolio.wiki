@@ -25,7 +25,19 @@ Youtube Music is a music app that allows you to listen to your favorite artists 
 
 ## How to log in or switch accounts?
 
-Youtube music uses the current google account on your phone, so the first time you open the app it will automatically log you in with your main google account. But in case you want to switch accounts just follow the next few steps
+Youtube music uses the current google account on your phone, so the first time you open the app it will automatically log you in with your main google account. But in case you want to use another account just follow the next few steps.
+### Steps
+1.
+<img src="https://github.com/JSierraReynoso/writing-portfolio/assets/144748408/100d670e-ab14-4d3e-866d-a0814ba3f48e" width="400">
+
+2.
+<img src="https://github.com/JSierraReynoso/writing-portfolio/assets/144748408/92f5ada4-01bb-48a4-b761-180cf8818b8d" width="400">
+
+3.
+<img src="https://github.com/JSierraReynoso/writing-portfolio/assets/144748408/b06d30df-c3a6-43b9-9bb7-178021ad6807" height="400">
+
+
+
 
 ## How to search for music?
 
