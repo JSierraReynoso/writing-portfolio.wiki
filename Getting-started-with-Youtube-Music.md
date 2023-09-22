@@ -1,9 +1,10 @@
-# A beginner guide on using the Youtube Music App on Android
-In this topic, you will learn how to get started with the YouTube Music App. Here are the features this guide is going to cover:
+# A beginner guide on using the YouTube Music App on Android
+In this topic, you will learn how to start with the YouTube Music App. Here are the features this guide is going to cover:
+
 # Table of Contents
 1. [What is YouTube Music?](#What-is-Youtube-Music)
 2. [How to download the app?](#How-to-download-the-app)
-3. [How to log in or switch accounts?](#How-to-log-in-or-switch-accounts)
+3. [How do you log in or switch accounts?](#How-do-you-log-in-or-switch-accounts)
 4. [How to search for music?](#How-to-search-for-music)
 5. [How to browse through your library?](#How-to-browse-through-your-library)
 6. [How to subscribe to Youtube Music Premium?](#How-to-subscribe-to-youtube-premium)
@@ -11,37 +12,40 @@ In this topic, you will learn how to get started with the YouTube Music App. Her
 8. [Summary](#Summary)
 
 ## What is Youtube Music?
-Youtube Music is a music app that allows you to listen to your favorite artists wherever you like.
+YouTube Music is an app that allows you to listen to your favorite artists wherever you like.
 
 ## How to download the app?
 ### Steps
-1. On your phone access the Play Store App
+1. On your phone, access the Play Store App
 <img src="https://github.com/JSierraReynoso/writing-portfolio/assets/144748408/197e9585-dc2d-41a9-9650-3f35d7c6b6c2" width="400">
 
 
-2. On the search tab look for the Youtube Music App and download it 
+2. On the search tab, look for the YouTube Music App and download it.
 <img src="https://github.com/JSierraReynoso/writing-portfolio/assets/144748408/4e2d8de9-aed9-4f39-9766-ec18b0bda7be" width="400">
 
 
-## How to log in or switch accounts?
+## How do you log in or switch accounts?
 
-Youtube music uses the current google account on your phone, so the first time you open the app it will automatically log you in with your main google account. But in case you want to use another account just follow the next few steps.
+YouTube Music uses your current Google account on your phone, so the first time you open the app, it automatically logs you in with your primary Google account. But in case you want to use another account, follow the next few steps.
 ### Steps
-1.
+1. Look for the small circle in the top right corner with your picture and click on it.
 <img src="https://github.com/JSierraReynoso/writing-portfolio/assets/144748408/100d670e-ab14-4d3e-866d-a0814ba3f48e" width="400">
 
-2.
+2. Then click on your name and switch to another account or add a new one. You can add a new account by clicking the + sign in the top right corner.
 <img src="https://github.com/JSierraReynoso/writing-portfolio/assets/144748408/92f5ada4-01bb-48a4-b761-180cf8818b8d" width="400">
-
-3.
 <img src="https://github.com/JSierraReynoso/writing-portfolio/assets/144748408/b06d30df-c3a6-43b9-9bb7-178021ad6807" height="400">
 
 
-
-
 ## How to search for music?
+Just look for the search sign and type the name of your favorite song or artist.
+
+<img src="https://github.com/JSierraReynoso/writing-portfolio/assets/144748408/6fb49b77-f400-40da-8aea-4b992b16e239" width="400">
 
 ## How to browse through your library?
+In the down-right corner is a sign that reads library; click on it and browse freely through your library.
+
+<img src="https://github.com/JSierraReynoso/writing-portfolio/assets/144748408/7cae8d4b-52b5-4e3d-8053-880ccf4561d1" width="400">
+
 
 ## How to subscribe to Youtube Music Premium?
 
