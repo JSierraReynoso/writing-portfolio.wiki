@@ -48,6 +48,24 @@ In the down-right corner is a sign that reads library; click on it and browse fr
 
 
 ## How to subscribe to Youtube Music Premium?
+If you wish to subscribe to YouTube Music Premium and receive all the benefits you will get, follow the next few steps.
+
+### Steps
+1.
+<img src="https://github.com/JSierraReynoso/writing-portfolio/assets/144748408/bfc04dd3-8801-4d6f-9ed2-272d37a793fd" width="400">
+
+
+2. 
+<img src="https://github.com/JSierraReynoso/writing-portfolio/assets/144748408/6cc27a13-677d-4900-a36d-7d693b795e63" width="400">
+
+3.
+<img src="https://github.com/JSierraReynoso/writing-portfolio/assets/144748408/1cde13d2-2d0a-45fc-b252-7e533c9767b4" height="400">
+<img src="https://github.com/JSierraReynoso/writing-portfolio/assets/144748408/35b1ea6e-ca58-498b-b355-3951b71120ce" height="400">
+
+
+
+
+
 
 ## What benefits you will receive if you subscribe to Youtube Music Premium?
 
