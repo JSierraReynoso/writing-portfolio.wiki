@@ -24,9 +24,5 @@ Welcome to the writing-portfolio wiki!
 
 [jordan.stanchev@jpdocu.com](mailto:sierrareynosojorge@gmail.com) 
 
-<div align="left"> 
-	<a href="https://www.youtube.com/watch?v=pNeim8mpLQ4"> 
-		<img src="https://img.youtube.com/vi/pNeim8mpLQ4/0.jpg" style="width:100%;"> 
-	</a> 
-</div>
+![](https://github.com/JSierraReynoso/writing-portfolio/blob/main/12%20main%20principles.png)
 
